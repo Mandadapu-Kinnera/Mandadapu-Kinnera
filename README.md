@@ -1,5 +1,5 @@
 <h1 align="center">Hi 👋, I'm Mandadapu Kinnera</h1>
-<h3 align="center">Product Engineer · Full-Stack Developer · AI Automatio</h3>
+<h3 align="center">Product Engineer · Full-Stack Developer · AI Automati</h3>
 
 <p align="center">
   <a href="mailto:mandadapukinnera@gmail.com"><img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
