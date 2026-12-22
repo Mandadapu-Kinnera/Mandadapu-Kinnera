@@ -22,7 +22,7 @@ I'm a full-stack product engineer who loves taking features from idea to product
 
 ---
 
-## 🧰 Tech Stack
+## 🧰 Tech Stac
 
 **Frontend**
 
