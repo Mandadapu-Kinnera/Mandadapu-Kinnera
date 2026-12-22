@@ -9,7 +9,7 @@
 
 ---
 
-## 🚀 About M
+## 🚀 About Me
 
 I'm a full-stack product engineer who loves taking features from idea to production: database design, Python/FastAPI APIs, and polished React and Next.js interfaces.
 
