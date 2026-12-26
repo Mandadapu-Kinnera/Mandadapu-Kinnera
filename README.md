@@ -97,13 +97,4 @@ I'm a full-stack product engineer who loves taking features from idea to product
 
 ---
 
-## 📊 GitHub Stats
-
-
-<p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=YOUR_GITHUB_USERNAME&theme=tokyonight&hide_border=true" alt="GitHub Streak"/>
-</p>
-
----
-
 <p align="center">⭐ Thanks for visiting! Let's build something great together.</p>
